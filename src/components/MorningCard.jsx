@@ -1,20 +1,28 @@
 import Card from './Card'
 import Field, { Input } from './Field'
-import { getLiveByMessage, getSalahFocus, QURAN_MICRO_PROMPT_TEXT, DUA_ACTIVATION_TEXT } from '../lib/content'
+import { QURAN_MICRO_PROMPT_TEXT } from '../lib/content'
 
-export default function MorningCard({ focus, intention, onIntentionChange, onMarkComplete, morningCompleted }) {
+const FALLBACK = {
+  liveMessage: 'Today, live by this Name in every moment.',
+  salahFocus: 'In Salah, focus on presence and meaning.',
+  duaActivation: 'Call upon Him by this Name in your duʿāʾ today.',
+  morningPrompt: 'One intention for today',
+}
+
+export default function MorningCard({ nameContent, intention, onIntentionChange, onMarkComplete, morningCompleted }) {
+  const c = nameContent || FALLBACK
   return (
-    <Card className="space-y-5">
-      <p className="text-gray-300 text-sm leading-relaxed">{getLiveByMessage(focus)}</p>
-      <p className="text-gray-300 text-sm leading-relaxed">{getSalahFocus(focus)}</p>
+    <Card className="space-y-5" data-style={nameContent?.style}>
+      <p className="text-gray-300 text-sm leading-relaxed">{c.liveMessage}</p>
+      <p className="text-gray-300 text-sm leading-relaxed">{c.salahFocus}</p>
       <p className="text-gray-400 text-sm">{QURAN_MICRO_PROMPT_TEXT}</p>
-      <p className="text-gray-400 text-sm">{DUA_ACTIVATION_TEXT}</p>
+      <p className="text-gray-400 text-sm">{c.duaActivation}</p>
       <Field label="One intention for today" id="morning-intention">
         <Input
           id="morning-intention"
           value={intention}
           onChange={(e) => onIntentionChange(e.target.value)}
-          placeholder="e.g. I will remember this Name when I feel impatient"
+          placeholder={c.morningPrompt}
         />
       </Field>
       {!morningCompleted ? (

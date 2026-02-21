@@ -23,6 +23,11 @@ function MainContent({
   updateDay,
   setShowSettings,
 }) {
+  const todayName =
+  names && ramadanDay != null && names[ramadanDay - 1]
+    ? names[ramadanDay - 1]
+    : null
+  
   const handleMorningIntention = (value) => {
     updateDay(activeUser.id, ramadanDay, { morning: { intention: value } })
   }
@@ -50,7 +55,7 @@ function MainContent({
           <NameCard names={names} day={ramadanDay} />
           {mode === 'morning' ? (
             <MorningCard
-              focus={activeUser.focus}
+              nameContent={todayName}
               intention={dayEntry.morning?.intention ?? ''}
               onIntentionChange={handleMorningIntention}
               onMarkComplete={handleMarkMorningComplete}
@@ -58,6 +63,7 @@ function MainContent({
             />
           ) : isWeekly ? (
             <WeeklyReflectionCard
+              nameContent={todayName}
               reflection={dayEntry.weekly?.reflection ?? ''}
               onReflectionChange={handleWeeklyReflection}
               onMarkComplete={handleMarkWeeklyComplete}
@@ -65,6 +71,7 @@ function MainContent({
             />
           ) : (
             <NightCard
+              nameContent={todayName}
               livedThisName={dayEntry.night?.livedThisName ?? ''}
               onLivedThisNameChange={(v) => handleNightField('livedThisName', v)}
               salahPresence={dayEntry.night?.salahPresence ?? ''}

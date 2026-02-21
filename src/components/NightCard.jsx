@@ -15,7 +15,10 @@ const QURAN_OPTIONS = [
   { value: 'No', label: 'No' },
 ]
 
+const FALLBACK_NIGHT_PROMPT = 'Did I live this Name today?'
+
 export default function NightCard({
+  nameContent,
   livedThisName,
   onLivedThisNameChange,
   salahPresence,
@@ -29,14 +32,15 @@ export default function NightCard({
   onMarkComplete,
   nightCompleted,
 }) {
+  const nightPrompt = nameContent?.nightPrompt || FALLBACK_NIGHT_PROMPT
   return (
-    <Card className="space-y-4">
-      <Field label="Did I live this Name?" id="night-lived">
+    <Card className="space-y-4" data-style={nameContent?.style}>
+      <Field label={nightPrompt} id="night-lived">
         <Textarea
           id="night-lived"
           value={livedThisName}
           onChange={(e) => onLivedThisNameChange(e.target.value)}
-          placeholder="Reflect on the day…"
+          placeholder={nameContent?.nightPrompt || 'Reflect on the day…'}
         />
       </Field>
       <Field label="Salah presence" id="night-salah">

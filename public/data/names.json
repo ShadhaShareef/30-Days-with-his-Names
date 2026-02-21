@@ -1,17 +1,12 @@
 [
-  {
-    "arabic": "الرَّحْمَنُ",
-    "meaning": "The Most Merciful",
-    "description": "The One who has immense mercy for all of creation."
-  },
-  {
-    "arabic": "الرَّحِيمُ",
-    "meaning": "The Especially Merciful",
-    "description": "The One who has mercy upon the believers."
-  },
-  {
-    "arabic": "المَلِكُ",
-    "meaning": "The King",
-    "description": "The Sovereign Lord, the One who owns and rules all that exists."
-  }
+  {"arabic":"الرَّحْمَنُ","transliteration":"Ar-Rahman","meaning":"The Most Merciful","description":"The One whose mercy encompasses all of creation without limit.","style":"gentle","liveMessage":"Today, embody mercy—especially where your ego wants to withhold it.","morningPrompt":"Where in your life do you tend to be harsh? Choose one space to soften today.","nightPrompt":"When did you struggle to show mercy today? What stopped you?","salahFocus":"In sujood, pause and feel that His mercy is already surrounding you.","duaActivation":"Ask Allah to expand your heart and make you a source of mercy."},
+  {"arabic":"الرَّحِيمُ","transliteration":"Ar-Raheem","meaning":"The Especially Merciful","description":"The One who continuously showers mercy upon the believers.","style":"compassionate","liveMessage":"Consistency in kindness reflects divine mercy.","morningPrompt":"Who deserves patience from you today?","nightPrompt":"Did your mercy depend on mood—or was it intentional?","salahFocus":"Lengthen one sujood and ask for forgiveness sincerely.","duaActivation":"Ask Allah to forgive you in ways you cannot see."},
+  {"arabic":"المَلِكُ","transliteration":"Al-Malik","meaning":"The King","description":"The Absolute Sovereign who owns and governs all existence.","style":"grounded","liveMessage":"Control is an illusion. Surrender restores clarity.","morningPrompt":"What are you trying to control that isn't yours?","nightPrompt":"Where did surrender bring you peace today?","salahFocus":"When saying 'Allahu Akbar', feel His authority over your worries.","duaActivation":"Ask Allah to detach your heart from false control."},
+  {"arabic":"القُدُّوسُ","transliteration":"Al-Quddus","meaning":"The Most Pure","description":"The One free from all imperfection and deficiency.","style":"reflective","liveMessage":"Purify one habit today.","morningPrompt":"What impurity—thought, action, or habit—needs cleansing?","nightPrompt":"Did you guard your tongue and thoughts?","salahFocus":"Before salah, consciously clear distractions.","duaActivation":"Ask Allah to purify your heart from hidden diseases."},
+  {"arabic":"السَّلَامُ","transliteration":"As-Salam","meaning":"The Source of Peace","description":"The One who grants peace and safety.","style":"calm","liveMessage":"Be the calm in one tense situation today.","morningPrompt":"Where can you choose peace over reaction?","nightPrompt":"Did you create peace—or tension?","salahFocus":"Slow your breathing before takbir.","duaActivation":"Ask Allah to settle your heart."},
+  {"arabic":"المُؤْمِنُ","transliteration":"Al-Mu'min","meaning":"The Giver of Security","description":"The One who grants faith and security.","style":"assured","liveMessage":"Move with quiet confidence today.","morningPrompt":"Where do you need to trust more deeply?","nightPrompt":"Did fear or faith guide your choices?","salahFocus":"Recite slowly and focus on meaning.","duaActivation":"Ask Allah to strengthen your certainty."},
+  {"arabic":"العَزِيزُ","transliteration":"Al-Aziz","meaning":"The All-Mighty","description":"The One who is powerful and cannot be overcome.","style":"strong","liveMessage":"Strength is self-control, not dominance.","morningPrompt":"Where do you need discipline today?","nightPrompt":"Did you master your impulses?","salahFocus":"Stand firm in qiyam with presence.","duaActivation":"Ask Allah to strengthen your will."},
+  {"arabic":"الحَكِيمُ","transliteration":"Al-Hakeem","meaning":"The Most Wise","description":"The One whose decisions are always wise and purposeful.","style":"insightful","liveMessage":"Respond thoughtfully, not emotionally.","morningPrompt":"What decision today requires wisdom, not impulse?","nightPrompt":"Did you pause before reacting?","salahFocus":"Reflect on one ayah deeply.","duaActivation":"Ask Allah to grant you wisdom in judgment."},
+  {"arabic":"الغَفُورُ","transliteration":"Al-Ghafoor","meaning":"The Most Forgiving","description":"The One who repeatedly forgives and conceals faults.","style":"humble","liveMessage":"Seek forgiveness before sleep.","morningPrompt":"Is there someone you need to forgive?","nightPrompt":"What mistake will you not repeat tomorrow?","salahFocus":"Increase istighfar after salah.","duaActivation":"Ask Allah to cover your flaws."},
+  {"arabic":"الرَّزَّاقُ","transliteration":"Ar-Razzaq","meaning":"The Provider","description":"The One who provides sustenance to all creation.","style":"grateful","liveMessage":"Recognize provision beyond money.","morningPrompt":"List three non-material blessings.","nightPrompt":"Did you show gratitude today?","salahFocus":"Thank Allah consciously in ruku.","duaActivation":"Ask Allah for halal, beneficial provision."}
 ]

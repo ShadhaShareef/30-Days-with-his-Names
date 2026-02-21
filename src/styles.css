@@ -13,3 +13,16 @@
     @apply min-h-screen flex flex-col items-center;
   }
 }
+
+/* Style-based tone personalization */
+[data-style] { border-color: var(--card-accent, rgba(74, 124, 111, 0.25)); }
+[data-style="gentle"] { --card-accent: rgba(74, 124, 111, 0.4); }
+[data-style="compassionate"] { --card-accent: rgba(74, 124, 111, 0.45); }
+[data-style="grounded"] { --card-accent: rgba(74, 124, 111, 0.5); }
+[data-style="reflective"] { --card-accent: rgba(74, 124, 111, 0.35); }
+[data-style="calm"] { --card-accent: rgba(74, 124, 111, 0.3); }
+[data-style="assured"] { --card-accent: rgba(74, 124, 111, 0.55); }
+[data-style="strong"] { --card-accent: rgba(74, 124, 111, 0.6); }
+[data-style="insightful"] { --card-accent: rgba(74, 124, 111, 0.4); }
+[data-style="humble"] { --card-accent: rgba(74, 124, 111, 0.35); }
+[data-style="grateful"] { --card-accent: rgba(74, 124, 111, 0.4); }

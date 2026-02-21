@@ -28,10 +28,11 @@ export function useNames() {
 }
 
 /**
- * Get the name entry for Ramadan day (1-based). Returns null if out of range.
+ * Get the name entry for Ramadan day (1-based). Rotates by index; cycles when fewer than 30 names.
+ * Returns null if out of range (day < 1 or day > 30).
  */
 export function getNameForDay(names, day) {
   if (!names.length || day < 1 || day > 30) return null
-  const index = day - 1
-  return index < names.length ? names[index] : null
+  const index = (day - 1) % names.length
+  return names[index]
 }
